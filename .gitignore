@@ -1,0 +1,8 @@
+node_modules
+npm-debug.log*
+dist
+.env
+backend/.env
+frontend/.env
+backend/data
+!backend/data/.gitkeep
